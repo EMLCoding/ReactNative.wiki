@@ -1,0 +1,1 @@
+Para el componente del reproductor de video se ha utilizado la siguiente librería: https://github.com/react-native-community/react-native-video
