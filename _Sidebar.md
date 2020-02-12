@@ -1,1 +1,5 @@
 * [Home](https://github.com/Edu-Estudios/ReactNative/wiki)
+* [1-Inicio](https://github.com/Edu-Estudios/ReactNative/wiki/Inicio-del-proyecto)
+* [2-Componentes React Native](https://github.com/Edu-Estudios/ReactNative/wiki/Componentes-React-Native)
+* [3-Librerias](https://github.com/Edu-Estudios/ReactNative/wiki/Librer%C3%ADas-externas)
+* [4-API Peliculas](https://github.com/Edu-Estudios/ReactNative/wiki/API)
